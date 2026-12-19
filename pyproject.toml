@@ -62,8 +62,8 @@ include = [
     "src/mdxnet_infer/**/*.toml",
 ]
 
-[tool.uv]
-dev-dependencies = [
+[dependency-groups]
+dev = [
     "pytest>=7.0",
     "ruff>=0.5",
 ]
